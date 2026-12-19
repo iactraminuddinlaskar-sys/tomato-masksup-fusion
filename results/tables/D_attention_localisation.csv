@@ -1,0 +1,10 @@
+variant,map,share inside leaf,share outside,leaf fraction,lift,pixel AUROC
+image_only,gradcam,0.750 ± 0.013,0.250 ± 0.013,0.521,1.491 ± 0.031,0.599 ± 0.009
+image_cbam,cbam,0.522 ± 0.001,0.478 ± 0.001,0.521,1.001 ± 0.001,0.562 ± 0.005
+image_cbam,gradcam,0.757 ± 0.012,0.243 ± 0.012,0.521,1.507 ± 0.028,0.605 ± 0.007
+image_cbam_masksup,cbam,0.774 ± 0.005,0.226 ± 0.005,0.521,1.531 ± 0.011,0.917 ± 0.004
+image_cbam_masksup,gradcam,0.727 ± 0.005,0.273 ± 0.005,0.521,1.443 ± 0.008,0.582 ± 0.002
+fusion_cbam,cbam,0.521 ± 0.000,0.479 ± 0.000,0.521,1.000 ± 0.000,0.576 ± 0.029
+fusion_cbam,gradcam,0.822 ± 0.015,0.178 ± 0.015,0.521,1.646 ± 0.029,0.662 ± 0.016
+fusion_cbam_masksup (proposed),cbam,0.778 ± 0.007,0.222 ± 0.007,0.521,1.538 ± 0.015,0.920 ± 0.001
+fusion_cbam_masksup (proposed),gradcam,0.813 ± 0.008,0.187 ± 0.008,0.521,1.623 ± 0.016,0.662 ± 0.009

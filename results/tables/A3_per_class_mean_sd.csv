@@ -1,0 +1,21 @@
+variant,class,precision,recall,f1,support
+image_only,early_blight,0.867 ± 0.011,0.836 ± 0.016,0.851 ± 0.004,213
+image_only,healthy,0.931 ± 0.002,0.970 ± 0.009,0.950 ± 0.004,459
+image_only,late_blight,0.928 ± 0.028,0.859 ± 0.021,0.892 ± 0.008,154
+image_only,leaf_miner,0.901 ± 0.019,0.900 ± 0.008,0.900 ± 0.013,303
+image_cbam,early_blight,0.877 ± 0.004,0.837 ± 0.012,0.857 ± 0.006,213
+image_cbam,healthy,0.934 ± 0.002,0.980 ± 0.005,0.956 ± 0.003,459
+image_cbam,late_blight,0.915 ± 0.004,0.864 ± 0.013,0.889 ± 0.008,154
+image_cbam,leaf_miner,0.922 ± 0.012,0.910 ± 0.004,0.916 ± 0.006,303
+image_cbam_masksup,early_blight,0.849 ± 0.011,0.854 ± 0.009,0.852 ± 0.001,213
+image_cbam_masksup,healthy,0.936 ± 0.009,0.970 ± 0.009,0.953 ± 0.005,459
+image_cbam_masksup,late_blight,0.915 ± 0.011,0.840 ± 0.043,0.875 ± 0.025,154
+image_cbam_masksup,leaf_miner,0.919 ± 0.003,0.902 ± 0.016,0.911 ± 0.009,303
+fusion_cbam,early_blight,0.908 ± 0.008,0.870 ± 0.022,0.889 ± 0.014,213
+fusion_cbam,healthy,0.936 ± 0.008,0.978 ± 0.009,0.957 ± 0.008,459
+fusion_cbam,late_blight,0.939 ± 0.029,0.894 ± 0.007,0.916 ± 0.015,154
+fusion_cbam,leaf_miner,0.948 ± 0.013,0.934 ± 0.006,0.941 ± 0.005,303
+fusion_cbam_masksup,early_blight,0.905 ± 0.014,0.892 ± 0.022,0.898 ± 0.007,213
+fusion_cbam_masksup,healthy,0.948 ± 0.003,0.974 ± 0.004,0.961 ± 0.003,459
+fusion_cbam_masksup,late_blight,0.924 ± 0.016,0.896 ± 0.011,0.910 ± 0.013,154
+fusion_cbam_masksup,leaf_miner,0.964 ± 0.007,0.948 ± 0.017,0.956 ± 0.009,303

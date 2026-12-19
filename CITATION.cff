@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Mask-supervised attention and sensor-conditioned fusion for background-robust plant disease recognition: A field case study on tomato"
+type: software
+authors:
+  - family-names: Laskar
+    given-names: Ramin Uddin
+  - family-names: Meena
+    given-names: Bhagwan Sahay
+  - family-names: Bhattacharyya
+    given-names: Pranaba Nanda
+  - family-names: Nath
+    given-names: Bharat Chandra
+license: MIT
+repository-code: "https://github.com/<your-username>/tomato-masksup-fusion"

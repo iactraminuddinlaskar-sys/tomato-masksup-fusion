@@ -1,0 +1,11 @@
+fusion,outcome,count (all seeds),note
+fusion_cbam_masksup,both correct,3019,P(true) went up in 62%; median Δ +0.001
+fusion_cbam_masksup,rescued,168,P(true) went up in 100%; median Δ +1.419
+fusion_cbam_masksup,harmed,71,P(true) went up in 0%; median Δ -1.236
+fusion_cbam_masksup,both wrong,129,fusion LESS confident than image-only in 59%
+fusion_cbam_masksup,McNemar,,"seed 42: rescued 51 / harmed 21, McNemar p = 0.000535 | seed 43: rescued 60 / harmed 28, McNemar p = 0.000846 | seed 44: rescued 57 / harmed 22, McNemar p = 0.000103"
+fusion_cbam,both correct,3043,P(true) went up in 53%; median Δ +0.000
+fusion_cbam,rescued,122,P(true) went up in 100%; median Δ +1.766
+fusion_cbam,harmed,67,P(true) went up in 0%; median Δ -1.330
+fusion_cbam,both wrong,155,fusion LESS confident than image-only in 61%
+fusion_cbam,McNemar,,"seed 42: rescued 45 / harmed 21, McNemar p = 0.00427 | seed 43: rescued 38 / harmed 29, McNemar p = 0.328 | seed 44: rescued 39 / harmed 17, McNemar p = 0.00456"

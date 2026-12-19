@@ -1,0 +1,13 @@
+variant,perturbation,sensors,accuracy,mean_msp,mean_entropy
+fusion_cbam,clean,active,0.9345,0.9652,0.095
+fusion_cbam,leaf_only_mean,active,0.9194,0.958,0.1156
+fusion_cbam,background_only,active,0.6705,0.8933,0.2826
+fusion_cbam,clean,ablated,0.9144,0.958,0.1143
+fusion_cbam,leaf_only_mean,ablated,0.8893,0.955,0.1273
+fusion_cbam,background_only,ablated,0.6002,0.8583,0.3764
+fusion_cbam_masksup,clean,active,0.941,0.9637,0.1058
+fusion_cbam_masksup,leaf_only_mean,active,0.9005,0.9518,0.1365
+fusion_cbam_masksup,background_only,active,0.5654,0.8378,0.423
+fusion_cbam_masksup,clean,ablated,0.9212,0.9508,0.1378
+fusion_cbam_masksup,leaf_only_mean,ablated,0.876,0.941,0.1662
+fusion_cbam_masksup,background_only,ablated,0.3791,0.8079,0.4978

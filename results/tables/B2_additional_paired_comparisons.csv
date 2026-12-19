@@ -1,0 +1,3 @@
+model,reference,delta_accuracy_pp,ci_low,ci_high,mcnemar_p_seeds
+fusion_cbam_masksup,fusion_cbam,0.65,-0.3,1.65,0.724/0.0422/1
+image_cbam_masksup,image_cbam,-0.59,-1.59,0.44,0.911/0.747/0.125
